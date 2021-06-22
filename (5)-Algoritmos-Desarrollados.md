@@ -1,4 +1,4 @@
-# Estructuras desarrolladas en TECFS:
+# Algoritmos desarrollados en TECFS:
 
 
 
