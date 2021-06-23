@@ -2,7 +2,6 @@
 
 ## Humming Code:
 
-
 ## Humming Decode: 
 
 ## Parity Checking
