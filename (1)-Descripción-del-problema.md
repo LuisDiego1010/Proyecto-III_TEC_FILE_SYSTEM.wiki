@@ -9,8 +9,6 @@
 ## Controller Node: El controller node debe encargarse de la gestión del almacenamiento y lectura de los libros que forman parte del RAID.
 
 ## Aplicación de prueba:
-## Para demostrar que TCFS funciona es necesario implementar una aplicación para indexar carpetas con libros.
-## Esta aplicación, llamada ceROBOT, recibe como parámetro una carpeta, abre todos los libros e inserta estos en
-## el RAID, guardando cada libro en partes, en los diferentes nodos que forman el RAID. Existe otra aplicación
-## llamada ceSEARCH que se encarga de buscar libros RAID, donde básicamente se deben ingresar palabras y debe
-## retornar la lista libros que coincidan con las palabras ingresadas. 
+1. Para demostrar que TCFS funciona es necesario implementar distintas aplicaciones para indexar carpetas con libros.
+La primera de ellas llamada ceROBOT, recibe como parámetro una carpeta, abre todos los libros e inserta estos en el RAID, guardando cada libro en partes, en los diferentes nodos que forman el RAID. 
+2. La otra de ellas llamada ceSEARCH que se encarga de buscar libros RAID, donde básicamente se deben ingresar palabras y debe retornar la lista libros que coincidan con las palabras ingresadas. 
