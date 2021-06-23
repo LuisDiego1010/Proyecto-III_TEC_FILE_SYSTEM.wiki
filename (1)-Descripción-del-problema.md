@@ -11,6 +11,6 @@ Los nodos disco se encargan de almacenar los datos del cliente (bytes) y demás 
 El controller node debe encargarse de la gestión del almacenamiento y lectura de los libros que forman parte del RAID.
 
 ## Aplicación de prueba:
-1. Para demostrar que TCFS funciona es necesario implementar distintas aplicaciones para indexar carpetas con libros.
-La primera de ellas llamada ceROBOT, recibe como parámetro una carpeta, abre todos los libros e inserta estos en el RAID, guardando cada libro en partes, en los diferentes nodos que forman el RAID. 
+Para demostrar que TCFS funciona es necesario implementar distintas aplicaciones para indexar carpetas con libros:
+1. La primera de ellas llamada ceROBOT, recibe como parámetro una carpeta, abre todos los libros e inserta estos en el RAID, guardando cada libro en partes, en los diferentes nodos que forman el RAID. 
 2. La otra de ellas llamada ceSEARCH que se encarga de buscar libros RAID, donde básicamente se deben ingresar palabras y debe retornar la lista libros que coincidan con las palabras ingresadas. 
