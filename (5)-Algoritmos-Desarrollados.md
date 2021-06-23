@@ -5,3 +5,4 @@
 
 ## Humming Decode: 
 
+## Parity Checking
