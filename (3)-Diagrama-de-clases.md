@@ -1,1 +1,1 @@
-![DIagrama](https://github.com/LuisDiego1010/Proyecto-III_TEC_FILE_SYSTEM/blob/main/UML%20TEC%20FILE%20SYSTEM.png)
+![Diagrama de Clases](https://github.com/LuisDiego1010/Proyecto-III_TEC_FILE_SYSTEM/blob/main/Wiki/Diagrama%20de%20clases.png)
