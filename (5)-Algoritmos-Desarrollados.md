@@ -28,3 +28,4 @@ Este es un algorimo para la compresión y descompresión de los datos, este util
 
 Huffman es utilizado en TEC FILE SYSTEM para realizar las comunicación entre TECFS-DISK, ControllerNode, ceROBOT y ceSEARCH. 
 
+![](https://github.com/LuisDiego1010/Proyecto-III_TEC_FILE_SYSTEM/blob/main/Wiki/Huffman.PNG)
