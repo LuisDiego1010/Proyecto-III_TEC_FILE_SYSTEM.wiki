@@ -2,7 +2,7 @@
 
 ## Este es un proyecto de la carrera de Ingeniería en Computadores del curso Algoritmos y Estructuras de Datos 2.
 
-## Realizado por:
+### Realizado por:
 * Barrios Campos Isaac
 * García Rojas Luis Diego
 * Garro Campos Carlos Akión
