@@ -1,4 +1,4 @@
-## En esta sección encontrará el enlace directo al atraso en jira, donde encontrará:
+## En esta sección encontrará el enlace directo al proyecto en DevOps, donde encontrará:
 
 * Lista de características identificadas e historias de usuario de la especificación.
 * Distribución de historias de usuarios.
