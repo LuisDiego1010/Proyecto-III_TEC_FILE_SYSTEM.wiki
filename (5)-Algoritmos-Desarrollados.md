@@ -3,9 +3,11 @@
 ## Parity Checking: 
 El parity check es la adición de un número adicional que indica la paridad del byte, o del
 stream de datos.
-Existen dos tipos de paridad
+Existen dos tipos de paridad:
+
 ● Paridad par: si la cantidad de 1 es impar se agrega un 1, si es par se agrega un 0
 ● Paridad impar si la cantidad de 1 es par se agrega un 1, si es impar se agrega un 0
+
 Una forma fácil de verlo es que se busca que la cantidad de unos sea igual a la de la paridad, en la par que hayan par cantidad de 1, en la impar que hayan impar cantidad de 1.El bit de paridad se agrega al momento de llegar el mensaje, y se recalcula al momento de
 mandar el archivo, si este difiere del calculado al llegar, sabemos que se ha dado un error.
 
